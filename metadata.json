@@ -1,0 +1,6 @@
+{
+  "name": "TL Prime Service Management",
+  "description": "TL Prime Service Management — heating and cooling service in Gwinnett and metro Atlanta, open 24 hours. Call (678) 900-0546.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
